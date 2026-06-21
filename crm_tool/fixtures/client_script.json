@@ -1,0 +1,13 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Candidate",
+  "enabled": 0,
+  "modified": "2026-06-21 11:49:38.544287",
+  "module": null,
+  "name": "Candidate List Filter",
+  "script": "frappe.listview_settings['Candidate'] = {\n    onload: function(listview) {\n        if (frappe.user.has_role('Sales Executive')) {\n            listview.filter_area.clear();\n            listview.filter_area.add([\n                ['Candidate', 'status', '=', 'Available'],\n            ]);\n        }\n    },\n    refresh: function(listview) {\n        if (frappe.user.has_role('Sales Executive')) {\n            listview.page.add_inner_button('My Candidates', function() {\n                listview.filter_area.clear();\n                listview.filter_area.add([\n                    ['Candidate', 'taken_by', '=', frappe.session.user],\n                ]);\n                listview.refresh();\n            });\n        }\n    }\n}",
+  "view": "List"
+ }
+]

@@ -1,0 +1,113 @@
+{
+ "name": "Client Company",
+ "module": "CRM Tool",
+ "doctype": "DocType",
+ "istable": 0,
+ "is_submittable": 0,
+ "track_changes": 1,
+ "autoname": "field:company_name",
+ "title_field": "company_name",
+ "fields": [
+  {
+   "fieldname": "company_name",
+   "fieldtype": "Data",
+   "label": "Company Name",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "contact_person",
+   "fieldtype": "Data",
+   "label": "Contact Person",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "phone",
+   "fieldtype": "Phone",
+   "label": "Phone"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email",
+   "options": "Email"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Small Text",
+   "label": "Address"
+  },
+  {
+   "fieldname": "assigned_to",
+   "fieldtype": "Link",
+   "label": "Assigned To",
+   "options": "User",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Active\nInactive",
+   "default": "Active",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "call_log_section",
+   "fieldtype": "Section Break",
+   "label": "Call Log"
+  },
+  {
+   "fieldname": "call_log",
+   "fieldtype": "Table",
+   "label": "Call Log",
+   "options": "Client Call Log"
+  },
+  {
+   "fieldname": "mail_log_section",
+   "fieldtype": "Section Break",
+   "label": "Mail Log"
+  },
+  {
+   "fieldname": "mail_log",
+   "fieldtype": "Table",
+   "label": "Mail Log",
+   "options": "Client Mail Log"
+  },
+  {
+   "fieldname": "follow_up_section",
+   "fieldtype": "Section Break",
+   "label": "Follow Up"
+  },
+  {
+   "fieldname": "follow_up",
+   "fieldtype": "Table",
+   "label": "Follow Up",
+   "options": "Client Follow Up"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "Admin",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "report": 1,
+   "permlevel": 0
+  },
+  {
+   "role": "Sales Executive",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 0,
+   "export": 0,
+   "report": 1,
+   "if_owner": 1,
+   "permlevel": 0
+  }
+ ]
+}

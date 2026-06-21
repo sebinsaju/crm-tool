@@ -1,0 +1,271 @@
+[
+ {
+  "app": "crm_tool",
+  "charts": [],
+  "content": "[{\"id\": \"h1\", \"type\": \"header\", \"data\": {\"text\": \"<b>CRM Admin Dashboard</b>\", \"col\": 12}}, {\"id\": \"n1\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Total Candidates\", \"col\": 4}}, {\"id\": \"n2\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Available Candidates\", \"col\": 4}}, {\"id\": \"n3\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Taken Candidates\", \"col\": 4}}, {\"id\": \"n4\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Total Client Companies\", \"col\": 4}}, {\"id\": \"n5\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Total Users\", \"col\": 4}}, {\"id\": \"h2\", \"type\": \"header\", \"data\": {\"text\": \"<b>Quick Access</b>\", \"col\": 12}}, {\"id\": \"s1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"All Candidates\", \"col\": 4}}, {\"id\": \"s2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Client Companies\", \"col\": 4}}, {\"id\": \"s3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Manage Users\", \"col\": 4}}]",
+  "custom_blocks": [],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "external_link": null,
+  "for_user": "",
+  "hide_custom": 0,
+  "icon": "users",
+  "indicator_color": null,
+  "is_hidden": 0,
+  "label": "CRM Admin",
+  "link_to": null,
+  "link_type": null,
+  "links": [
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "All Candidates",
+    "link_count": 0,
+    "link_to": "Candidate",
+    "link_type": "DocType",
+    "onboard": 1,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Client Companies",
+    "link_count": 0,
+    "link_to": "Client Company",
+    "link_type": "DocType",
+    "onboard": 1,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Manage Users",
+    "link_count": 0,
+    "link_to": "User",
+    "link_type": "DocType",
+    "onboard": 1,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   }
+  ],
+  "modified": "2026-06-21 17:56:22",
+  "module": "CRM Tool",
+  "name": "CRM Admin",
+  "number_cards": [
+   {
+    "label": "Total Candidates",
+    "number_card_name": "Total Candidates"
+   },
+   {
+    "label": "Available Candidates",
+    "number_card_name": "Available Candidates"
+   },
+   {
+    "label": "Taken Candidates",
+    "number_card_name": "Taken Candidates"
+   },
+   {
+    "label": "Total Client Companies",
+    "number_card_name": "Total Client Companies"
+   },
+   {
+    "label": "Total Users",
+    "number_card_name": "Total Users"
+   }
+  ],
+  "parent_page": "",
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": "",
+  "roles": [
+   {
+    "role": "Admin"
+   }
+  ],
+  "sequence_id": 1.0,
+  "shortcuts": [
+   {
+    "color": "Grey",
+    "doc_view": null,
+    "format": "",
+    "icon": null,
+    "kanban_board": null,
+    "label": "All Candidates",
+    "link_to": "Candidate",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Grey",
+    "doc_view": null,
+    "format": "",
+    "icon": null,
+    "kanban_board": null,
+    "label": "Client Companies",
+    "link_to": "Client Company",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Grey",
+    "doc_view": null,
+    "format": "",
+    "icon": null,
+    "kanban_board": null,
+    "label": "Manage Users",
+    "link_to": "User",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "DocType",
+    "url": null
+   }
+  ],
+  "title": "CRM Admin",
+  "type": "Workspace"
+ },
+ {
+  "app": "crm_tool",
+  "charts": [],
+  "content": "[{\"id\": \"crms1\", \"type\": \"header\", \"data\": {\"text\": \"<b>CRM Sales</b>\", \"col\": 12}}, {\"id\": \"crms2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Candidate Pool\", \"col\": 4}}, {\"id\": \"crms3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"My Candidates\", \"col\": 4}}, {\"id\": \"crms4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"My Client Companies\", \"col\": 4}}]",
+  "custom_blocks": [],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "external_link": null,
+  "for_user": null,
+  "hide_custom": 0,
+  "icon": "user",
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "CRM Sales",
+  "link_to": null,
+  "link_type": "DocType",
+  "links": [
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Candidate Pool",
+    "link_count": 0,
+    "link_to": "Candidate",
+    "link_type": "DocType",
+    "onboard": 1,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "My Candidates",
+    "link_count": 0,
+    "link_to": "Candidate",
+    "link_type": "DocType",
+    "onboard": 1,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "My Client Companies",
+    "link_count": 0,
+    "link_to": "Client Company",
+    "link_type": "DocType",
+    "onboard": 1,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   }
+  ],
+  "modified": "2026-06-21 09:56:49",
+  "module": "CRM Tool",
+  "name": "CRM Sales",
+  "number_cards": [],
+  "parent_page": null,
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [
+   {
+    "role": "Sales Executive"
+   }
+  ],
+  "sequence_id": 2.0,
+  "shortcuts": [
+   {
+    "color": "Grey",
+    "doc_view": null,
+    "format": "",
+    "icon": null,
+    "kanban_board": null,
+    "label": "Candidate Pool",
+    "link_to": "Candidate",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Grey",
+    "doc_view": null,
+    "format": "",
+    "icon": null,
+    "kanban_board": null,
+    "label": "My Candidates",
+    "link_to": "Candidate",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Grey",
+    "doc_view": null,
+    "format": "",
+    "icon": null,
+    "kanban_board": null,
+    "label": "My Client Companies",
+    "link_to": "Client Company",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "DocType",
+    "url": null
+   }
+  ],
+  "title": "CRM Sales",
+  "type": "Workspace"
+ }
+]

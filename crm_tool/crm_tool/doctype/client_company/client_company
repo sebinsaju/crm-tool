@@ -1,0 +1,3 @@
+
+cd ~/frappe-bench
+bench --site frontend migrate

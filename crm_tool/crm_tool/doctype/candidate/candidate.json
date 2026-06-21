@@ -1,0 +1,102 @@
+{
+ "name": "Candidate",
+ "module": "CRM Tool",
+ "doctype": "DocType",
+ "istable": 0,
+ "is_submittable": 0,
+ "track_changes": 1,
+ "autoname": "field:candidate_name",
+ "title_field": "candidate_name",
+ "fields": [
+  {
+   "fieldname": "candidate_name",
+   "fieldtype": "Data",
+   "label": "Candidate Name",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "read_only": 0
+  },
+  {
+   "fieldname": "phone",
+   "fieldtype": "Phone",
+   "label": "Phone",
+   "in_list_view": 1,
+   "read_only": 0
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email",
+   "options": "Email",
+   "read_only": 0
+  },
+  {
+   "fieldname": "position",
+   "fieldtype": "Data",
+   "label": "Position Applied For",
+   "in_list_view": 1,
+   "read_only": 0
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Available\nTaken\nWaiting for Interview\nInterview Attended\nSelected\nRejected\nWaiting for Contract\nContract Approved",
+   "default": "Available",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "reqd": 1,
+   "read_only": 0
+  },
+  {
+   "fieldname": "taken_by",
+   "fieldtype": "Link",
+   "label": "Taken By",
+   "options": "User",
+   "in_list_view": 1,
+   "read_only": 0
+  },
+  {
+   "fieldname": "client_company",
+   "fieldtype": "Link",
+   "label": "Client Company",
+   "options": "Client Company",
+   "read_only": 0
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes",
+   "read_only": 0
+  },
+  {
+   "fieldname": "resume",
+   "fieldtype": "Attach",
+   "label": "Resume",
+   "read_only": 0
+  }
+ ],
+ "permissions": [
+  {
+   "role": "Admin",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "report": 1,
+   "permlevel": 0
+  },
+  {
+   "role": "Sales Executive",
+   "read": 1,
+   "write": 1,
+   "create": 0,
+   "delete": 0,
+   "export": 0,
+   "report": 1,
+   "permlevel": 0
+  }
+ ]
+}

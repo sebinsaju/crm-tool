@@ -1,0 +1,30 @@
+{
+ "name": "Client Follow Up",
+ "module": "CRM Tool",
+ "doctype": "DocType",
+ "istable": 1,
+ "editable_grid": 1,
+ "fields": [
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Follow Up Date",
+   "in_list_view": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Pending\nDone",
+   "in_list_view": 1
+  }
+ ],
+ "permissions": []
+}

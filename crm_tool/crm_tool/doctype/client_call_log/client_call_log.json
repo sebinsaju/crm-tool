@@ -1,0 +1,29 @@
+{
+ "name": "Client Call Log",
+ "module": "CRM Tool",
+ "doctype": "DocType",
+ "istable": 1,
+ "editable_grid": 1,
+ "fields": [
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Date",
+   "in_list_view": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "contacted_person",
+   "fieldtype": "Data",
+   "label": "Contacted Person",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes",
+   "in_list_view": 1
+  }
+ ],
+ "permissions": []
+}
